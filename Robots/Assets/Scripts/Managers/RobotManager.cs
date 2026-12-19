@@ -217,10 +217,10 @@ public class RobotManager : MonoBehaviour
                 rb2D.AddForceAtPosition(Moves[id].right * 50 * Moves[id].GetComponent<DetailWhell>().ValReadProperties[6], Moves[id].position);
         }
 
-        speed = rb2D.velocity.magnitude;
+        speed = rb2D.linearVelocity.magnitude;
         if (speed > maxSpeed)
         {
-            rb2D.velocity = rb2D.velocity.normalized * maxSpeed;
+            rb2D.linearVelocity = rb2D.linearVelocity.normalized * maxSpeed;
         }
     }
 }

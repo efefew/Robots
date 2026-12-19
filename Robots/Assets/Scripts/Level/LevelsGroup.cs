@@ -21,14 +21,14 @@ public class LevelsGroup : MonoBehaviour
 
     }
 }
-[SerializeField]
+
 public class LevelInfo
 {
     public LevelObject[] levelObjects;
     public LevelObject[] tasks;
     public string[] tasksLabel;
 }
-[SerializeField]
+
 public class LevelObject
 {
     public int idObject;

@@ -6,7 +6,6 @@ public class LevelManager : MonoBehaviour
     public string levelTheme, taskDescription;
     public TaskManager[] taskManagers;
     GameManagement gameManager;
-    [SerializeField]
     private void Start()
     {
         gameManager = transform.parent.GetComponent<GameManagement>();
